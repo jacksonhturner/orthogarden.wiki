@@ -1,0 +1,1 @@
+how to edit config file and describes functions of parameters
