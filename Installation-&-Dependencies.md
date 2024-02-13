@@ -1,6 +1,6 @@
 ### Dependencies
 
-As Orthogarden is built through Nextflow and its packages are managed through Singularity, both must be installed prior to use. Installation onto a server with robust CPU and memory is highly recommended. This software has been tested on centaur.ag.utk.edu and isaac@login.utk.edu. 
+As Orthogarden is built through Nextflow and its packages are managed through Singularity, both must be installed prior to use. Installation onto a server with robust CPU and memory is highly recommended. This software has been tested on centaur.ag.utk.edu and isaac.login.utk.edu. 
 
 ### Installation
 
