@@ -1,3 +1,4 @@
+* [Home](https://github.com/jacksonhturner/orthogarden/wiki)
 * [Installation & Dependencies](https://github.com/jacksonhturner/orthogarden/wiki/Installation-&-Dependencies)
 * [Quick Start](https://github.com/jacksonhturner/orthogarden/wiki/Quick-Start)
 * [Configuration](https://github.com/jacksonhturner/orthogarden/wiki/Configuration)
