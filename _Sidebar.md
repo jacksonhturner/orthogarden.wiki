@@ -1,5 +1,5 @@
-* Installation & Dependencies
-* Quick Start
-* Configuration
-* Accessing and Interpreting Output
-* Troubleshooting
+* [Installation & Dependencies](https://github.com/jacksonhturner/orthogarden/wiki/Installation-&-Dependencies)
+* [Quick Start](https://github.com/jacksonhturner/orthogarden/wiki/Quick-Start)
+* [Configuration](https://github.com/jacksonhturner/orthogarden/wiki/Configuration)
+* [Accessing & Interpreting Output](https://github.com/jacksonhturner/orthogarden/wiki/Accessing-and-Interpreting-Output)
+* [Troubleshooting](https://github.com/jacksonhturner/orthogarden/wiki/Troubleshooting)
