@@ -7,4 +7,5 @@ As Orthogarden is built through Nextflow and its packages are managed through Si
 Orthogarden is publicly available through [its github page](https://github.com/jacksonhturner/orthogarden/). Currently, this is the only supported method of installation for this software.
 
 `wget http://github.com/jacksonhturner/orthogarden/releases/download/v0.1/orthogarden-linux64.tar.gz
+
 tar xzf orthogarden-linux64.tar.gz`
