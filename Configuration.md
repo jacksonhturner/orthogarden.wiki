@@ -1,1 +1,37 @@
-how to edit config file and describes functions of parameters
+Orthogarden requires two inputs to run -- a metadata file organized as a .csv file and a configurable shell script.
+
+
+## Metadata csv
+
+The metadata file contains four columns with a header of `id,r1,r2,ref`. The header must be present in the file for Orthogarden to function. Samples must either be short, paired-end reads or an assembly. There are no plans for Orthogarden to support single-end reads. The descriptions for the four columns are as follows:
+
+`id` A personal identifier for a particular sample
+
+`r1` The file path to the forward set of short reads for a particular sample. If this sample is an assembly, leave this column blank.
+
+`r2` The file path to the reverse set of short reads for a particular sample. If this sample is an assembly, leave this column blank.
+
+`ref` The file path to the assembly of a particular sample. If this sample is a set of short reads, leave this column blank.
+
+## Shell script
+
+A shell script featuring parameters, both required and optional, is required to initiate Orthogarden. A description of parameters is provided below:
+
+### Required Parameters
+
+`nextflow run ../orthogarden/main.nf` While technically not a parameter, this must be the first line of the shell script, as it initiates the Nextflow pipeline.
+
+`--input` This must reference a comma-separated metadata file with the structure provided above. 
+
+### Optional Parameters
+
+`--kraken-db` This must reference a kraken2 database, which must be downloaded onto the user's system if non-target contamination is to be filtered by Orthogarden.
+
+`--skip_qc` Including this parameter will skip the FastQC and MultiQC steps of this pipeline. This parameter must be declared as either true or false. 
+
+`--skip-kraken` Including this parameter will skip the kraken2 step of this pipeline. This parameter must be declared as either true or false. 
+
+`--r1_adapter` If `--skip_qc` is declared, this parameter is required.
+
+`--r2_adapter` If `--skip_qc` is declared, this parameter is required.
+
