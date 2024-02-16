@@ -12,4 +12,4 @@ This phylogeny may be used as an input file for a third party program designed f
 
 ### Evaluating contribution of taxa to retrieval of orthologs
 
-This section references a feature currently in development. Check back later!
+This section references a feature currently in development. Check back later for more information!
