@@ -41,6 +41,6 @@ A shell script featuring parameters, both required and optional, is required to 
 
 `--r2_adapter` The R2 adapter sequence. If `--skip_qc` is declared, this parameter should be omitted.
 
-`--minimum-length` Discard reads of this length in bp or less.
+`--minimum-length` Discard reads of this length in bp or less. If `--skip_qc` is declared, this parameter should be omitted.
 
 `--buffer-n` 
