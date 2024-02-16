@@ -1,4 +1,4 @@
-Orthogarden produces a variety of files that are stored in one directory for user convenience.
+Orthogarden produces a variety of files that are stored in a single directory for user convenience.
 
 ## Navigating the Publish Directory
 
