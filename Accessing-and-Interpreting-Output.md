@@ -1,3 +1,7 @@
+Orthogarden produces a variety of files that are stored in one directory for user convenience.
+
+## Navigating the Publish Directory
+
 The output created from Orthogarden is accessible at every step of the pipeline. The `--publish-dir` parameter of the shell script used to run Orthogarden will create a directory where all work is stored. A `project` directory is available within the `--publish-dir` and two directories `project/work` and `project/publish` are within it. `project/publish` stores soft links of the input and output files of Orthogarden's modules. Each module is represented with a directory in `project/publish`. `project/work` contains the raw data associated with the soft links in `project/publish` and is not organized for human interpretation. 
 
 ### Retrieving and interpreting the completed phylogeny
