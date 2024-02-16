@@ -6,7 +6,7 @@ A directory provided in `orthogarden/example_runs/bacteria_four` contains the fi
 
 If no errors occur, the pipeline will run from initiation to completion with no user input necessary. It is recommended for Orthogarden to be initiated in screen to ensure the pipeline runs without interruption. An image of the screen provided by Nextflow can be found below and is generated each time it is run. The following interface is provided by nextflow after a successful initiation and updates with the Orthogarden's progress in real time.
 
-<image>
+An image of the orthogarden interface goes here.
 
 ## Running Orthogarden on your data
 
