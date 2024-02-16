@@ -15,7 +15,7 @@ The metadata file contains four columns with a header of `id,r1,r2,ref`. The hea
 
 ## Shell script
 
-A shell script featuring parameters, both required and optional, is required to initiate Orthogarden. A description of parameters is provided below:
+A shell script featuring parameters, both necessary and optional, is required to initiate Orthogarden. A description of parameters is provided below:
 
 ### Necessary Parameters
 
