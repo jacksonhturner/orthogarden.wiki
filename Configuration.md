@@ -17,7 +17,7 @@ The metadata file contains four columns with a header of `id,r1,r2,ref`. The hea
 
 A shell script featuring parameters, both required and optional, is required to initiate Orthogarden. A description of parameters is provided below:
 
-### Required Parameters
+### Necessary Parameters
 
 `nextflow run ../orthogarden/main.nf` While technically not a parameter, this must be the first line of the shell script, as it initiates the Nextflow pipeline.
 
