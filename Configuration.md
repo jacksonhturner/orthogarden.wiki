@@ -1,7 +1,7 @@
 Orthogarden requires two inputs to run -- a metadata file organized as a .csv file and a configurable shell script.
 
 
-## Metadata csv
+## Metadata .csv file
 
 The metadata file contains four columns with a header of `id,r1,r2,ref`. The header must be present in the file for Orthogarden to function. Samples must either be short, paired-end reads or an assembly. There are no plans for Orthogarden to support single-end reads. The descriptions for the four columns are as follows:
 
@@ -20,6 +20,8 @@ A shell script featuring parameters, both necessary and optional, is required to
 ### Necessary Parameters
 
 `nextflow run ../orthogarden/main.nf` While technically not a parameter, this must be the first line of the shell script, as it initiates the Nextflow pipeline.
+
+`--publish-dir` The directory for where work and output files are stored. More details are available on [Orthogarden's 'Accessing & Interpreting Output` wiki page](https://github.com/jacksonhturner/orthogarden/wiki/Accessing-and-Interpreting-Output).
 
 `--input` This must reference a comma-separated metadata file with the structure provided above. 
 
