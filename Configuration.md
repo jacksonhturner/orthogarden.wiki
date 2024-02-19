@@ -19,7 +19,7 @@ A shell script featuring parameters, both necessary and optional, is required to
 
 ### Necessary Parameters
 
-`nextflow run ../orthogarden/main.nf` While technically not a parameter, this must be the first line of the shell script, as it initiates the Nextflow pipeline.
+`nextflow run ../orthogarden/main.nf` While technically not a parameter itself, this must be the first line of the shell script, as it initiates the Nextflow pipeline.
 
 `--publish-dir` The directory for where work and output files are stored. More details are available on [Orthogarden's 'Accessing & Interpreting Output` wiki page](https://github.com/jacksonhturner/orthogarden/wiki/Accessing-and-Interpreting-Output).
 
