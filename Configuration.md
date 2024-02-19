@@ -1,4 +1,4 @@
-Orthogarden requires two inputs to run -- a metadata file organized as a .csv file and a configurable shell script.
+Orthogarden requires two inputs to run, a metadata file organized as a .csv file and a configurable shell script.
 
 
 ## Metadata .csv file
