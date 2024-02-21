@@ -29,7 +29,7 @@ nextflow run ~/orthogarden/main.nf \
 |`--r1_adapter`|string|The R1 adapter sequence. Requires `--skip_trim` true.|false|
 |`--r2_adapter`|string|The R2 adapter sequence. Requires `--skip_trim` true.|false|
 |`--minimum-length`|int|Discard reads of this length in bp or less. Requires `--skip_trim` true.|30|
-|`--buffer-n`|int|For processes that need to call containers on thousands of files, use n batches per container instead|500|
+|`--buffer-n`|int|Use n files/batch for multi-gene processing steps|500|
 |`--threshold_val`|float|The threshold of OrthoFinder genes existing as SCG (0 to 1)|0.9|
 |`--masking-threshold`|float|This is the proportion of missing data required for masking (0 to 1).|0.4|
 |`--retain-third_pos`|bool|Include third codon positions in your phylogeny.|true|
