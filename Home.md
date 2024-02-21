@@ -22,14 +22,6 @@ Welcome to the Orthogarden wiki!
 
 To use orthogarden, you'll need to provide a comma-separated (csv) metadata file that contains *either* paired-end sequences or assembled reference genomes.
 
-The formatting must match the following, including header:
-```
-id,r1,r2,ref
-taxonA,/path/to/forward.fastq,/path/to/reverse.fastq,
-taxonB,/path/to/forward.fastq/path/to/reverse.fastq,
-taxonC,,,reference.fna
-```
-
 <notes on using the included helper script>
 
 ### Output
