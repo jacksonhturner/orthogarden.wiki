@@ -8,7 +8,7 @@ When calling Orthogarden, in addition to the <link to calling from CLI> `nextflo
 |:-|:-|:-|
 |`--publish-dir`|path|Where work and output files are stored. See [Accessing & Interpreting Output](https://github.com/jacksonhturner/orthogarden/wiki/Accessing-and-Interpreting-Output).|
 |`--input`|path|This must reference a comma-separated metadata file with the structure provided <here>.|
-|`--augustus-ref`|string|Augustus reference identifier to annotate assemblies. See existing species at [the augustus webpage.](https://bioinf.uni-greifswald.de/augustus/).|
+|`--augustus-ref`|string|Augustus reference identifier to annotate assemblies. Species list [here](https://github.com/Gaius-Augustus/Augustus/blob/master/docs/RUNNING-AUGUSTUS.md) and at [the augustus webpage.](https://bioinf.uni-greifswald.de/augustus/).|
 
 
 Example (assuming results directory is where you want output and orthogarden is cloned to your $HOME directory):
