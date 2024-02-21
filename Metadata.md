@@ -8,4 +8,4 @@ taxonB,/path/to/forward.fastq/path/to/reverse.fastq,
 taxonC,,,reference.fna
 ```
 
-<steps on metadata creation helper script here>
+#TODO steps on metadata creation helper script here
