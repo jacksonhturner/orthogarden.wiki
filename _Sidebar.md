@@ -4,5 +4,6 @@
 * [Configuration](https://github.com/jacksonhturner/orthogarden/wiki/Configuration)
   * [Metadata](https://github.com/jacksonhturner/orthogarden/wiki/Metadata)
   * [Parameters](https://github.com/jacksonhturner/orthogarden/wiki/Parameters)
+  * [Parameters](https://github.com/jacksonhturner/orthogarden/wiki/Profiles)
 * [Accessing & Interpreting Output](https://github.com/jacksonhturner/orthogarden/wiki/Accessing-and-Interpreting-Output)
 * [Troubleshooting](https://github.com/jacksonhturner/orthogarden/wiki/Troubleshooting)
