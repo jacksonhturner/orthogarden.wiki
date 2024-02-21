@@ -42,6 +42,16 @@ Post-run stats are coming soon!
 
 ## Scalability
 
+* Users can choose intensity of analysis in shell script based on local.config file
+* local.config file can be modified directly based on user needs(?)
+
 ## Example phylogenies (mostly for later)
 
+* Anopheles phylogeny
+* Bigger phylogeny from well-known dataset?
+* We can include Dixidae/Simuliidae/Diptera phylogenies here after they get published
+
 ## And more!
+
+* Orthogarden paper?
+* Other things
