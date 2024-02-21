@@ -8,17 +8,15 @@ When calling Orthogarden, in addition to the <link to calling from CLI> `nextflo
 |:-|:-|:-|
 |`--publish-dir`|path|Where work and output files are stored. See [Accessing & Interpreting Output](https://github.com/jacksonhturner/orthogarden/wiki/Accessing-and-Interpreting-Output).|
 |`--input`|path|This must reference a comma-separated metadata file with the structure provided <here>.|
-|`--augustus-ref`|string|Augustus reference to annotate assemblies. See existing species at [the augustus webpage.](https://bioinf.uni-greifswald.de/augustus/).|
+|`--augustus-ref`|string|Augustus reference identifier to annotate assemblies. See existing species at [the augustus webpage.](https://bioinf.uni-greifswald.de/augustus/).|
 
 
-Example:
+Example (assuming results directory is where you want output and orthogarden is cloned to your $HOME directory):
 ```
 nextflow run ~/orthogarden/main.nf \
-    --publish-dir <> \
+    --publish-dir results \
     --input metadata.csv \
-    --augustus-ref <> \
-    --masking-threshold 0.4 \
-    --retain-third_pos false
+    --augustus-ref "aedes"
 ```
 
 ## Optional Parameters
