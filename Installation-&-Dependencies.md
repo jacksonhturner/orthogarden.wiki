@@ -1,6 +1,6 @@
 ## Dependencies
 
-As Orthogarden is built for LINUX-based systems through **Nextflow** and its packages are managed through **Apptainer** (FKA Singularity). Both must be installed prior to use.
+Orthogarden is built for LINUX-based systems and relies on **Nextflow** and **Apptainer** (FKA Singularity). Both must be installed prior to use.
 
 Nextflow installation routes:
 - [Nextflow quick install guide](https://www.nextflow.io/docs/latest/getstarted.html) (requires Java)
