@@ -1,15 +1,17 @@
 ## Dependencies
 
-As Orthogarden is built through Nextflow and its packages are managed through Apptainer (FKA Singularity). Both must be installed prior to use.
+As Orthogarden is built through Nextflow and its packages are managed through Apptainer (FKA Singularity) and runs on LINUX-based systems. Both must be installed prior to use.
 
-Getting Nextflow:
-- https://www.nextflow.io/docs/latest/getstarted.html
-Getting Apptainer:
+Nextflow installation routes:
+- [Nextflow quick install guide](https://www.nextflow.io/docs/latest/getstarted.html) (requires Java)
+- [Nextflow conda image](https://anaconda.org/bioconda/nextflow) (requires Anaconda)
+
+Apptainer installation routes:
 - [Apptainer quick install](https://apptainer.org/docs/user/latest/quick_start.html#quick-installation)
+- [Apptainer binary](https://apptainer.org/docs/admin/1.2/installation.html) See "Install unprivileged from pre-built binaries".
+- we recommend against using the conda package for singularity (v3.8.7) as it is quite dated and has been found to have unintended behaviors with Orthogarden
 
-
-
-Installation onto a server with robust CPU and memory is highly recommended. This software has been tested on centaur.ag.utk.edu and isaac.login.utk.edu.
+Installation onto a server with robust CPU and memory is highly recommended. This software has been tested on multi-user server (RHEL 8.9; 503GB; 96 cores) and using slurm management settings on the University of Tennessee ISAAC-NG HPC.
 
 
 
