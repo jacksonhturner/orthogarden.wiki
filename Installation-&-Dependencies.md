@@ -9,3 +9,5 @@ Orthogarden is publicly available through [its github page](https://github.com/j
 `wget http://github.com/jacksonhturner/orthogarden/releases/download/v0.1/orthogarden-linux64.tar.gz`
 
 `tar xzf orthogarden-linux64.tar.gz`
+
+(This tar file doesn't exist yet.)
