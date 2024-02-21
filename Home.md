@@ -1,11 +1,20 @@
-Welcome to the orthogarden wiki!
+Welcome to the Orthogarden wiki!
 
-## What makes orthogarden unique
+## What makes Orthogarden unique
+
+* Automated/minimal user input
+* Scalable
+* Configurable
+* No reference genes required 
+* Uses any combination of paired-end reads and assemblies
 
 ## Use cases
 
-## Input/output files
+* Make phylogenies with well-characterized taxa
+* Make phylogenies with poorly-characterized taxa
+* Anything where a ML phylogeny would be useful
 
+## Input/output files
 
 To use orthogarden, you'll need to provide a comma-separated (csv) metadata file that contains *either* paired-end sequences or assembled reference genomes.
 
@@ -19,7 +28,7 @@ taxonC,,,reference.fna
 
 <notes on using the included helper script>
 
-## Scaleability
+## Scalability
 
 ## Example phylogenies (mostly for later)
 
