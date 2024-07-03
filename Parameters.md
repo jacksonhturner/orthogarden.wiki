@@ -33,3 +33,4 @@ nextflow run ~/orthogarden/main.nf \
 |`--threshold_val`|float|The threshold of OrthoFinder genes existing as SCG (0 to 1)|0.9|
 |`--masking-threshold`|float|This is the proportion of missing data required for masking (0 to 1).|0.4|
 |`--retain-third_pos`|bool|Include third codon positions in your phylogeny.|true|
+|`--ulimit`|int|Maximum file limit for OrthoFinder step|100000|
