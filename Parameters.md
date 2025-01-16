@@ -22,7 +22,7 @@ nextflow run ~/orthogarden/main.nf \
 ## Optional Parameters
 |parameter|type|description|default|
 |:-|:-|:-|:-|
-|`--kraken-db`|path|Kraken2 database of non-target sequences to filter such as [these](https://benlangmead.github.io/aws-indexes/k2).|false|
+|`--kraken_db`|path|Kraken2 database of non-target sequences to filter such as [these](https://benlangmead.github.io/aws-indexes/k2).|false|
 |`--skip_qc`|bool|Skip the FastQC and MultiQC steps of this pipeline.|true|
 |`--skip-kraken`|bool|Skip the kraken2 step of this pipeline.|true|
 |`--skip_trim`|bool|Skip trimming steps|true|
