@@ -13,13 +13,10 @@ OrthoGarden comes with simple `local` profiles `two`, `four`, and `eight`, invok
 ```
 .
 └── conf
-    ├── slurm.config
-    └── slurm_custom.config
+    └── local.config
 ```
-The file [slurm.config](https://github.com/jacksonhturner/orthogarden/blob/main/conf/slurm.config) defines the slurm parameters to use for the various processes in the pipeline. Each imports the `clusterOptions` from the slurm_custom.config file.
 
-**Modifying [slurm_custom.config](https://github.com/jacksonhturner/orthogarden/blob/main/conf/slurm_custom.config) to meet the account, qos, and partition settings of your HPC will be necessary before running OrthoGarden on slurm-based servers**.
-
+The file [local.config](https://github.com/jacksonhturner/orthogarden/blob/main/conf/local.config) defines the parameters to use for the various processes in the local pipeline. Modify this file to limit or expand the computational capacity of the pipeline for your system.
 
 ## Slurm profile
 
@@ -32,7 +29,7 @@ It may also be possible to run OrthoGarden using slurm-based system using the fo
 OrthoGarden has been tested on the UTK High Performance and Scientific Computing cluster ISAAC-NG.
 
 
-### Local config
+### Slurm config
 
 ```
 .
@@ -43,6 +40,9 @@ OrthoGarden has been tested on the UTK High Performance and Scientific Computing
 The file [slurm.config](https://github.com/jacksonhturner/orthogarden/blob/main/conf/slurm.config) defines the slurm parameters to use for the various processes in the pipeline. Each imports the `clusterOptions` from the slurm_custom.config file.
 
 **Modifying [slurm_custom.config](https://github.com/jacksonhturner/orthogarden/blob/main/conf/slurm_custom.config) to meet the account, qos, and partition settings of your HPC will be necessary before running OrthoGarden on slurm-based servers**.
+
+
+### Slurm example run
 
 The following sbatch script might be modified for other slurm-based HPC systems, but it will be highly dependent on the limitations of the account, partition, and qos of the server.
 
