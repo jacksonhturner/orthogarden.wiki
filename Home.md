@@ -2,7 +2,7 @@ Welcome to the Orthogarden wiki!
 
 * [Home](https://github.com/jacksonhturner/orthogarden/wiki)
 * [Installation & Dependencies](https://github.com/jacksonhturner/orthogarden/wiki/Installation-&-Dependencies)
-* [Tutorial](https://github.com/jacksonhturner/orthogarden/wiki/Tutorial)
+* [Kraken2 Database](https://github.com/jacksonhturner/orthogarden/wiki/Kraken2-Database)
 * [Metadata](https://github.com/jacksonhturner/orthogarden/wiki/Metadata)
 * [Parameters](https://github.com/jacksonhturner/orthogarden/wiki/Parameters)
 * [Profiles](https://github.com/jacksonhturner/orthogarden/wiki/Profiles)
