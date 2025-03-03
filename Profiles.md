@@ -1,16 +1,50 @@
 # Profiles
 
-#TODO mention the following:
-- local
-  - four
-  - eight
-- slurm
-  - setup file
-  - sbatch settings
+## Local profiles
+
+OrthoGarden comes with simple `local` profiles `two`, `four`, and `eight`, invoked in the pipeline run using:
+
+```
+-profile local,four
+```
+
+### Local config
+
+```
+.
+└── conf
+    ├── slurm.config
+    └── slurm_custom.config
+```
+The file [slurm.config](https://github.com/jacksonhturner/orthogarden/blob/main/conf/slurm.config) defines the slurm parameters to use for the various processes in the pipeline. Each imports the `clusterOptions` from the slurm_custom.config file.
+
+**Modifying [slurm_custom.config](https://github.com/jacksonhturner/orthogarden/blob/main/conf/slurm_custom.config) to meet the account, qos, and partition settings of your HPC will be necessary before running OrthoGarden on slurm-based servers**.
+
 
 ## Slurm profile
 
-OrthoGarden has been tested on the UTK High Performance and Scientific Computing cluster ISAAC-NG. The following sbatch script might be modified for other slurm-based HPC systems, but it will be highly dependent on the limitations of the account, partition, and qos of the server.
+It may also be possible to run OrthoGarden using slurm-based system using the following profile when running the pipeline:
+
+```
+-profile slurm,custom
+```
+
+OrthoGarden has been tested on the UTK High Performance and Scientific Computing cluster ISAAC-NG.
+
+
+### Local config
+
+```
+.
+└── conf
+    ├── slurm.config
+    └── slurm_custom.config
+```
+The file [slurm.config](https://github.com/jacksonhturner/orthogarden/blob/main/conf/slurm.config) defines the slurm parameters to use for the various processes in the pipeline. Each imports the `clusterOptions` from the slurm_custom.config file.
+
+**Modifying [slurm_custom.config](https://github.com/jacksonhturner/orthogarden/blob/main/conf/slurm_custom.config) to meet the account, qos, and partition settings of your HPC will be necessary before running OrthoGarden on slurm-based servers**.
+
+The following sbatch script might be modified for other slurm-based HPC systems, but it will be highly dependent on the limitations of the account, partition, and qos of the server.
 
 ```
 #!/bin/bash
