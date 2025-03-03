@@ -7,6 +7,8 @@ Thankfully, it's easy to find pre-made Kraken2 databases, such as those hosted o
 
 Hypothetical download of Kraken2 database (assuming you want to remove Refeq archaea, bacteria, viral, plasmid, human1, UniVec_Core, protozoa, fungi & plant from your reads).
 ```
+mkdir kraken2_pluspfp_16gb_20241228
+cd kraken2_pluspfp_16gb_20241228
 wget https://genome-idx.s3.amazonaws.com/kraken/k2_pluspfp_16gb_20241228.tar.gz
 tar -xvzf k2_pluspfp_16gb_20241228.tar.gz
 ```
@@ -14,5 +16,5 @@ tar -xvzf k2_pluspfp_16gb_20241228.tar.gz
 Running OrthoGarden with the Kraken2 database is as easy as including this parameter on your pipeline run:
 
 ```
---kraken_db < path to k2_pluspfp_16gb_20241228 >
+--kraken_db /path/to/kraken2_pluspfp_16gb_20241228
 ```
