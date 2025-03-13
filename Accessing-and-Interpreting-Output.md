@@ -2,7 +2,33 @@ Orthogarden produces a variety of files that are stored in a single directory fo
 
 ## Navigating the Publish Directory
 
-The output created from Orthogarden is accessible at every step of the pipeline. The `--publish-dir` parameter of the shell script used to run Orthogarden will create a directory where all work is stored. A `project` directory is available within the `--publish-dir` which contains two directories nested within it, `project/work` and `project/publish`. `project/publish` stores soft links of the input and output files of Orthogarden's modules. Each module is represented with a directory in `project/publish`. `project/work` contains the raw data associated with the soft links in `project/publish` and is not organized for human interpretation. 
+Intermediate output files created by OrthoGarden are accessible at every step of the pipeline. Navigating into the directory, set in the output directory when starting an OrthoGarden run, contains the following directory structure:
+
+```
+.
+├── publish
+|   ├── align_nt
+|   ├── augustus
+|   ├── design
+|   ├── iqtree
+|   ├── mafft
+|   ├── mstatx
+|   ├── mstatx_scores
+|   ├── orthofinder
+|   ├── orthofinder_finder
+|   ├── remove_thirds
+|   ├── summary
+|   ├── summary_table
+|   └── trimal
+└── work
+```
+
+The `work` directory contains all intermediate files for each analysis under alias subdirectories organized in a human-unreadable fashion accessible by nextflow. Altering files within `work` will impact OrthoGarden's `-resume` function. 
+
+`publish` stores final intermediate files for each step within OrthoGarden. These human-readable files are organized into subdirectories for each analysis.
+
+> [!NOTE]
+> _Intermediate files can be accessed in `publish` while OrthoGarden is running, so long as the requisite analysis is complete._
 
 ### Retrieving and interpreting the completed phylogeny
 
