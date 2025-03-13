@@ -28,7 +28,7 @@ The `work` directory contains all intermediate files for each analysis under ali
 `publish` stores final intermediate files for each step within OrthoGarden. These human-readable files are organized into subdirectories for each analysis.
 
 > [!NOTE]
-> _Intermediate files can be accessed in `publish` while OrthoGarden is running, so long as the requisite analysis is complete._
+> _Intermediate files for completed analyses can be accessed in `publish` while OrthoGarden is running._
 
 ### Retrieving and interpreting the completed phylogeny
 
