@@ -93,7 +93,7 @@ summary_table_with_taxon.tsv uses gene completeness scores from summary_table_wi
 > _Taxa highly divergent from the ingroup or with highly incomplete assemblies are observed to demonstrate less complete genes._
 
 > [!NOTE]
-> _Reducing the value of the taxonomic occupancy threshold (set by the `--threshold` parameters when initiating OrthoGarden) may increase the number of relatively complete genes recovered._
+> _Reducing the value of the taxonomic occupancy threshold (set by the `--threshold_val` parameters when initiating OrthoGarden) may increase the number of relatively complete genes recovered._
 
 ## Variability of recovered genes between taxa
 
