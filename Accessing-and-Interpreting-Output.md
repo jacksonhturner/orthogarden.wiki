@@ -56,7 +56,7 @@ OrthoGarden creates summary tables that provide users an overview of the relativ
 |       └── summary_table_with_taxon.tsv 🌱
 └── work
 ```
-#### summary_table_with_genes.tsv
+### summary_table_with_genes.tsv
 
 summary_table_with_genes.tsv shows how complete a specific gene recovered from a specific taxon is compared to the most complete copy of that gene recovered from all taxa. Rows of this dataset represent each gene recovered for analysis and columns are organized as follows:
 
