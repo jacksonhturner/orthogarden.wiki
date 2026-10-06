@@ -8,15 +8,14 @@ When calling Orthogarden, in addition to the <link to calling from CLI> `nextflo
 |:-|:-|:-|
 |`--publish-dir`|path|Where work and output files are stored. See [Accessing & Interpreting Output](https://github.com/jacksonhturner/orthogarden/wiki/Accessing-and-Interpreting-Output).|
 |`--input`|path|This must reference a comma-separated metadata file with the structure provided <here>.|
-|`--augustus-ref`|string|Augustus reference identifier to annotate assemblies. Species lists [here](https://github.com/Gaius-Augustus/Augustus/blob/master/docs/RUNNING-AUGUSTUS.md) and [here](https://bioinf.uni-greifswald.de/augustus/).|
+
 
 
 Example (assuming results directory is where you want output and orthogarden is cloned to your $HOME directory):
 ```
 nextflow run ~/orthogarden/main.nf \
     --publish-dir results \
-    --input metadata.csv \
-    --augustus-ref "aedes"
+    --input metadata.csv
 ```
 
 ## Optional Parameters
@@ -26,8 +25,6 @@ nextflow run ~/orthogarden/main.nf \
 |`--skip_qc`|bool|Skip the FastQC and MultiQC steps of this pipeline.|true|
 |`--skip-kraken`|bool|Skip the kraken2 step of this pipeline.|true|
 |`--skip_trim`|bool|Skip trimming steps|true|
-|`--r1_adapter`|string|The R1 adapter sequence. Requires `--skip_trim` false.|false|
-|`--r2_adapter`|string|The R2 adapter sequence. Requires `--skip_trim` false.|false|
 |`--minimum-length`|int|Discard reads of this length in bp or less. Requires `--skip_trim` true.|30|
 |`--buffer-n`|int|Use n files/batch for multi-gene processing steps|500|
 |`--threshold_val`|float|The threshold of OrthoFinder genes existing as SCG (0 to 1)|0.9|
